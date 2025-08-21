@@ -1,0 +1,31 @@
+﻿  Building 'NtCreateThread-Inject' with toolset 'WindowsKernelModeDriver10.0' and the 'Desktop' target platform.
+  DriverEntry.c
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(12,30): warning C4022: “MmIsAddressValid”: 指针与实参 1 不匹配
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(22,30): warning C4022: “MmIsAddressValid”: 指针与实参 1 不匹配
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(39,30): warning C4022: “MmIsAddressValid”: 指针与实参 1 不匹配
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(67,44): warning C4152: 非标准扩展，表达式中的函数/数据指针转换
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(69,16): warning C4152: 非标准扩展，表达式中的函数/数据指针转换
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(52,11): warning C4295: “strShellCode”: 数组太小，无法包括终止 null 字符
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(67,12): warning C4996: 'ExAllocatePool': ExAllocatePool is deprecated, use ExAllocatePool2.
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(99,97): warning C4133: “函数”: 从“ULONG *”到“PSIZE_T”的类型不兼容
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(108,99): warning C4133: “函数”: 从“ULONG *”到“PSIZE_T”的类型不兼容
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(180,153): warning C4047: “函数”:“SIZE_T”与“void *”的间接级别不同
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(180,148): warning C4024: “SetNtCreateThreadRemotEx”: 形参和实参 8 的类型不同
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(176,121): warning C4100: “ExitStatus”: 未引用的形参
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(222,108): warning C4047: “函数”:“PSIZE_T”与“ULONG64”的间接级别不同
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(222,100): warning C4024: “ZwAllocateVirtualMemory”: 形参和实参 4 的类型不同
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(230,98): warning C4047: “函数”:“PSIZE_T”与“ULONG64”的间接级别不同
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(230,91): warning C4024: “ZwAllocateVirtualMemory”: 形参和实参 4 的类型不同
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(241,15): warning C4189: “StAddr”: 局部变量已初始化但不引用
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(251,34): warning C4100: “pDriverObject”: 未引用的形参
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(257,15): warning C4047: “初始化”:“PEPROCESS”与“unsigned __int64”的间接级别不同
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(255,68): warning C4100: “Reg_Path”: 未引用的形参
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(21): warning C4701: 使用了可能未初始化的局部变量“dwKiServiceInternal”
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(38): warning C4701: 使用了可能未初始化的局部变量“dwKiSystemServiceStart”
+C:\Users\26433\source\repos\Hook测试\DriverEntry.c(47): warning C4701: 使用了可能未初始化的局部变量“SSDTaddr”
+  Hook测试.vcxproj -> C:\Users\26433\source\repos\Hook测试\x64\Debug\NtCreateThread-Inject.sys
+  Done Adding Additional Store
+  Successfully signed: C:\Users\26433\source\repos\Hook\x64\Debug\NtCreateThread-Inject.sys
+  
+  Inf2Cat task was skipped as there were no inf files to process
+  
